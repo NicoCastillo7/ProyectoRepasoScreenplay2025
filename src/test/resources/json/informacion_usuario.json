@@ -1,0 +1,20 @@
+{
+  "informacionUsuario": [
+    {
+      "datosActualizados1": {
+        "nombre": "nicolas daniel",
+        "razonSocial": "BANCOLOMBIA",
+        "direccion": "cra 7 34",
+        "perfil":"Ingeniero" ,
+        "especialidad":"Calidad"
+      },
+      "datosActualizados2": {
+        "nombre": "nicolas samuel",
+        "razonSocial": "DAVIVIENDA",
+        "direccion": "cra 7 34",
+        "perfil":"Ingeniero" ,
+        "especialidad":"Calidad"
+      }
+    }
+  ]
+}

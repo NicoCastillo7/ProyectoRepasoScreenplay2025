@@ -1,0 +1,16 @@
+{
+  "datosSesion": [
+    {
+      "credenciales1": {
+        "usuario": "nsgutierrez5@misena.edu.co",
+        "clave": "Prueba123*",
+        "sesion": "NS"
+      },
+      "credenciales2": {
+        "usuario": "nsgutierrez5@misena.edu.co",
+        "clave": "Prueba123*",
+        "sesion": "NS"
+      }
+    }
+  ]
+}
